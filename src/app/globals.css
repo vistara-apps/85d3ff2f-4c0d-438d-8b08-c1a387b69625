@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(220 20% 10%);
+  --foreground: hsl(0 0% 95%);
+  --card: hsl(220 20% 15%);
+  --card-foreground: hsl(0 0% 95%);
+  --popover: hsl(220 20% 15%);
+  --popover-foreground: hsl(0 0% 95%);
+  --primary: hsl(220 80% 45%);
+  --primary-foreground: hsl(0 0% 95%);
+  --secondary: hsl(220 20% 20%);
+  --secondary-foreground: hsl(0 0% 95%);
+  --muted: hsl(220 20% 20%);
+  --muted-foreground: hsl(0 0% 75%);
+  --accent: hsl(30 80% 55%);
+  --accent-foreground: hsl(0 0% 10%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 95%);
+  --border: hsl(220 20% 20%);
+  --input: hsl(220 20% 20%);
+  --ring: hsl(220 80% 45%);
+  --radius: 16px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
